@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - SOKAY | سياسة الخصوصية</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family:'Inter',sans-serif;
+    background:#0A0E27;
+    color:#E8E9F5;
+    line-height:1.85;
+    min-height:100vh;
+  }
+  body.lang-ar { font-family:'Tajawal',sans-serif; }
+
+  .top-band {
+    background:linear-gradient(180deg, #0A0E27 0%, #141A48 100%);
+    padding:48px 20px 0;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .top-band::before {
+    content:'';
+    position:absolute; inset:0;
+    background:radial-gradient(600px 300px at 50% -10%, rgba(232,170,61,0.18) 0%, transparent 65%);
+  }
+  .logo {
+    font-family:'Baloo Bhaijaan 2',sans-serif;
+    font-size:34px; font-weight:700;
+    color:#F0BE5F;
+    letter-spacing:1px;
+    position:relative; z-index:1;
+  }
+  .top-band h1 {
+    font-family:'Baloo Bhaijaan 2',sans-serif;
+    font-size:22px; font-weight:600;
+    color:#F3F1FF;
+    margin-top:14px;
+    position:relative; z-index:1;
+  }
+  .top-band .updated {
+    font-size:13px; color:#8890c8; margin-top:8px; position:relative; z-index:1;
+  }
+
+  /* Language switcher */
+  .lang-switch {
+    position:relative; z-index:1;
+    display:inline-flex;
+    gap:4px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid #2A3070;
+    border-radius:50px;
+    padding:4px;
+    margin:26px 0 0;
+  }
+  .lang-switch button {
+    font-family:'Inter',sans-serif;
+    font-size:13.5px;
+    font-weight:700;
+    padding:9px 22px;
+    border-radius:50px;
+    border:none;
+    background:transparent;
+    color:#8890c8;
+    cursor:pointer;
+    transition:all 0.2s ease;
+  }
+  .lang-switch button.active {
+    background:#E8AA3D;
+    color:#2C1E05;
+  }
+
+  .top-spacer { height:36px; }
+
+  .wrap {
+    max-width:760px;
+    margin:0 auto;
+    padding:0 24px 90px;
+  }
+
+  [data-lang-block] { display:none; }
+  [data-lang-block].active { display:block; }
+
+  .intro {
+    background:#141A48;
+    border:1px solid #2A3070;
+    border-radius:16px;
+    padding:22px 24px;
+    font-size:15px;
+    color:#C9CEEF;
+    margin-bottom:36px;
+  }
+
+  section { margin-bottom:32px; }
+
+  h2 {
+    font-family:'Baloo Bhaijaan 2',sans-serif;
+    font-size:19px;
+    font-weight:600;
+    color:#F0BE5F;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:14px;
+    padding-bottom:10px;
+    border-bottom:1px solid #2A3070;
+  }
+  h2 .num {
+    display:inline-flex; align-items:center; justify-content:center;
+    width:26px; height:26px; border-radius:8px;
+    background:rgba(232,170,61,0.15);
+    color:#F0BE5F;
+    font-size:13px; font-weight:700;
+    flex-shrink:0;
+  }
+
+  p { font-size:14.5px; color:#C9CEEF; margin-bottom:10px; }
+
+  ul { margin:8px 0 14px; }
+  body.lang-en ul { padding-left:20px; }
+  body.lang-ar ul { padding-right:20px; }
+  li { font-size:14.5px; color:#C9CEEF; margin-bottom:8px; }
+  li strong { color:#F3F1FF; }
+
+  .callout {
+    background:rgba(79,168,160,0.10);
+    border:1px solid rgba(79,168,160,0.3);
+    border-radius:14px;
+    padding:16px 18px;
+    font-size:14px;
+    color:#C9CEEF;
+    margin:14px 0;
+  }
+  .callout strong { color:#4FA8A0; }
+
+  .services-row {
+    display:flex; flex-wrap:wrap; gap:10px;
+    margin:14px 0 6px;
+  }
+  .service-chip {
+    background:#1F245A;
+    border:1px solid #343B85;
+    border-radius:12px;
+    padding:9px 16px;
+    font-size:13.5px;
+    font-weight:700;
+    color:#C9CEEF;
+  }
+
+  .contact-box {
+    background:linear-gradient(135deg, #1F245A, #181D4D);
+    border:1px solid #2A3070;
+    border-radius:16px;
+    padding:24px;
+    text-align:center;
+  }
+  .contact-box p { color:#C9CEEF; }
+  .contact-box a {
+    color:#F0BE5F;
+    font-weight:700;
+    text-decoration:none;
+    font-size:16px;
+  }
+  .contact-box a:hover { text-decoration:underline; }
+
+  footer {
+    text-align:center;
+    padding:30px 20px 50px;
+    font-size:12.5px;
+    color:#6871ab;
+  }
+
+  @media (max-width:480px) {
+    .top-band { padding:40px 16px 0; }
+    .logo { font-size:28px; }
+    .top-band h1 { font-size:18px; }
+    .wrap { padding:0 18px 70px; }
+    h2 { font-size:17px; }
+  }
+</style>
+</head>
+<body class="lang-en">
+
+  <div class="top-band">
+    <div class="logo">SOKAY</div>
+    <h1 data-i18n-title>Privacy Policy</h1>
+    <div class="updated" data-i18n-updated>Last updated: July 9, 2026</div>
+    <div class="lang-switch">
+      <button id="btnEn" onclick="setPPLang('en')" class="active">English</button>
+      <button id="btnAr" onclick="setPPLang('ar')">العربية</button>
+    </div>
+  </div>
+
+  <div class="top-spacer"></div>
+
+  <div class="wrap">
+
+    <!-- ============================= ENGLISH ============================= -->
+    <div data-lang-block="en" class="active">
+
+      <div class="intro">
+        This Privacy Policy explains how SOKAY ("we", "us", "our") collects, uses, and protects your information when you use the SOKAY mobile application (the "App"). By using the App, you agree to the practices described in this policy.
+      </div>
+
+      <section>
+        <h2><span class="num">1</span>Information We Collect</h2>
+        <ul>
+          <li><strong>Account information:</strong> the username, password, and optional email address you provide when creating an account, and the gender you select for your avatar.</li>
+          <li><strong>Google Sign-In:</strong> if you choose to sign in with Google, we receive your name and email address from your Google account, with your consent.</li>
+          <li><strong>Gameplay data:</strong> we may save your in-game progress, such as your level and the items you own, to provide a better gaming experience.</li>
+          <li><strong>In-game messages:</strong> messages may be stored to provide the chat feature, protect users, and investigate reports when necessary.</li>
+          <li><strong>Advertising data:</strong> if you choose to watch a reward video ad, Google AdMob may process limited data as described in Google's own privacy policy.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span>How We Use Your Information</h2>
+        <ul>
+          <li>To create and manage your account</li>
+          <li>To operate core gameplay features and save your progress</li>
+          <li>To enable social features such as friends and in-game chat</li>
+          <li>To display leaderboards and public profile information you choose to share</li>
+          <li>To show optional reward ads</li>
+          <li>To maintain the security of your account and resolve technical issues</li>
+        </ul>
+        <p>We do <strong>not</strong> sell your personal information to third parties, and we do not use it for any purpose beyond what is described in this policy.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span>Third-Party Services</h2>
+        <p>SOKAY relies on the following trusted third-party services to operate:</p>
+        <div class="services-row">
+          <span class="service-chip">Google Sign-In</span>
+          <span class="service-chip">Google AdMob</span>
+          <span class="service-chip">Supabase</span>
+        </div>
+        <p>Each provider processes data according to its own privacy policy. We recommend reviewing <a href="https://policies.google.com/privacy" style="color:#F0BE5F;" target="_blank">Google's Privacy Policy</a> and <a href="https://supabase.com/privacy" style="color:#F0BE5F;" target="_blank">Supabase's Privacy Policy</a> for more details.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span>Data Security</h2>
+        <p>We use appropriate security measures and technologies to protect your account and data from unauthorized access, disclosure, or misuse. However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span>Children's Privacy</h2>
+        <p>SOKAY is not directed at children under the age of 13 (or the applicable minimum age in your country). We do not knowingly collect personal information from children under this age. If we learn that we have collected personal information from a child without parental consent, we will delete it promptly. If you are a parent or guardian and believe your child has provided us with personal information, please contact us using the details below.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span>Your Rights</h2>
+        <ul>
+          <li><strong>Access</strong> the personal information we hold about you</li>
+          <li><strong>Update</strong> your username or gender directly from your profile page in the App</li>
+          <li><strong>Request deletion</strong> of your account and associated data</li>
+          <li><strong>Revoke</strong> Google Sign-In access at any time from your Google Account settings</li>
+        </ul>
+        <p>To exercise any of these rights, please contact us at the email address below.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span>Data Retention</h2>
+        <p>We retain your information for as long as your account remains active. When you request account deletion, your personal data will be permanently removed within a reasonable timeframe, except where retention is required by law.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span>Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for operational, legal, or regulatory reasons. We will update the "Last updated" date above whenever material changes are made. We encourage you to review this page periodically.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">9</span>Contact Us</h2>
+        <div class="contact-box">
+          <p>If you have any questions about this Privacy Policy or our data practices, we're happy to help:</p>
+          <p style="margin-top:14px;">📧 <a href="mailto:sokayteam@gmail.com">sokayteam@gmail.com</a></p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ============================= ARABIC ============================= -->
+    <div data-lang-block="ar" dir="rtl">
+
+      <div class="intro">
+        توضح سياسة الخصوصية هذه كيف تقوم SOKAY ("نحن") بجمع معلوماتك واستخدامها وحمايتها عند استخدامك لتطبيق SOKAY ("التطبيق"). باستخدامك للتطبيق، فأنت توافق على الممارسات الموضحة في هذه السياسة.
+      </div>
+
+      <section>
+        <h2><span class="num">1</span>المعلومات التي نجمعها</h2>
+        <ul>
+          <li><strong>معلومات الحساب:</strong> اسم المستخدم وكلمة المرور والبريد الإلكتروني (اختياري) اللي تزودنا فيهم عند إنشاء حساب، والجنس اللي تحدده للصورة الرمزية.</li>
+          <li><strong>تسجيل الدخول بواسطة Google:</strong> إذا اخترت تسجيل الدخول بحساب Google، نستلم اسمك وبريدك الإلكتروني من حساب Google، بعد موافقتك.</li>
+          <li><strong>بيانات اللعب:</strong> قد نقوم بحفظ بيانات تقدمك داخل اللعبة، مثل مستوى التقدم والعناصر التي تمتلكها، لتوفير تجربة لعب أفضل.</li>
+          <li><strong>الرسائل داخل اللعبة:</strong> قد يتم تخزين الرسائل داخل اللعبة لتقديم خدمة المحادثة، وحماية المستخدمين، ومعالجة البلاغات عند الحاجة.</li>
+          <li><strong>بيانات الإعلانات:</strong> إذا اخترت مشاهدة إعلان مكافأة، قد تقوم خدمة Google AdMob بمعالجة بيانات محدودة وفق سياسة الخصوصية الخاصة بها.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span>كيف نستخدم معلوماتك</h2>
+        <ul>
+          <li>لإنشاء حسابك وإدارته</li>
+          <li>لتشغيل آلية اللعب الأساسية وحفظ تقدمك</li>
+          <li>لتمكين الميزات الاجتماعية مثل الأصدقاء والدردشة داخل اللعبة</li>
+          <li>لعرض لوحة المتصدرين ومعلومات ملفك الشخصي العام اللي تختار مشاركتها</li>
+          <li>لعرض إعلانات المكافآت الاختيارية</li>
+          <li>للحفاظ على أمان حسابك وحل المشاكل التقنية</li>
+        </ul>
+        <p>نحن <strong>لا نبيع</strong> بياناتك الشخصية لأي طرف ثالث، ولا نستخدمها لأي غرض غير موضح في هذه السياسة.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span>خدمات الأطراف الثالثة</h2>
+        <p>تعتمد SOKAY على مزودي الخدمات الموثوقين التالية لتشغيل التطبيق:</p>
+        <div class="services-row">
+          <span class="service-chip">Google Sign-In</span>
+          <span class="service-chip">Google AdMob</span>
+          <span class="service-chip">Supabase</span>
+        </div>
+        <p>يعالج كل مزود البيانات وفق سياسة الخصوصية الخاصة فيه. ننصح بمراجعة <a href="https://policies.google.com/privacy" style="color:#F0BE5F;" target="_blank">سياسة خصوصية Google</a> و<a href="https://supabase.com/privacy" style="color:#F0BE5F;" target="_blank">سياسة خصوصية Supabase</a> لمزيد من التفاصيل.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span>أمان البيانات</h2>
+        <p>نستخدم وسائل وتقنيات أمنية مناسبة لحماية حسابك وبياناتك من الوصول غير المصرح به أو الإفصاح أو سوء الاستخدام. مع ذلك، لا توجد وسيلة نقل أو تخزين إلكتروني آمنة بنسبة 100%، ولا نستطيع ضمان الأمان المطلق.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span>خصوصية الأطفال</h2>
+        <p>لعبة SOKAY غير موجهة للأطفال دون سن 13 عامًا (أو السن الأدنى المحدد وفق قوانين بلدك). نحن لا نجمع بيانات شخصية عن قصد من أطفال دون هذا السن. إذا تبيّن لنا أننا جمعنا بيانات من طفل دون السن القانونية دون موافقة ولي الأمر، سنقوم بحذفها فورًا. إذا كنت وليّ أمر وتعتقد أن طفلك زوّدنا ببيانات شخصية، يرجى التواصل معنا عبر البيانات أدناه.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span>حقوقك</h2>
+        <ul>
+          <li><strong>الوصول</strong> إلى بياناتك الشخصية المخزنة لدينا</li>
+          <li><strong>تعديل</strong> اسم المستخدم أو الجنس مباشرة من صفحة الملف الشخصي داخل التطبيق</li>
+          <li><strong>طلب حذف</strong> حسابك وجميع البيانات المرتبطة به</li>
+          <li><strong>سحب</strong> صلاحية تسجيل الدخول بجوجل في أي وقت من إعدادات حساب Google</li>
+        </ul>
+        <p>لممارسة أي من هذه الحقوق، يرجى التواصل معنا عبر البريد الإلكتروني أدناه.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span>الاحتفاظ بالبيانات</h2>
+        <p>نحتفظ ببياناتك طالما كان حسابك نشطًا. عند طلبك حذف حسابك، سيتم حذف بياناتك الشخصية بشكل نهائي خلال مدة معقولة، باستثناء أي بيانات مطلوب الاحتفاظ بها بموجب القانون.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8</span>التعديلات على هذه السياسة</h2>
+        <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتعكس أي تغييرات في ممارساتنا أو لأسباب تشغيلية أو قانونية. سنقوم بتحديث تاريخ "آخر تحديث" أعلى الصفحة عند إجراء أي تعديل جوهري. ننصحك بمراجعة هذه الصفحة بشكل دوري.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">9</span>تواصل معنا</h2>
+        <div class="contact-box">
+          <p>إذا كان لديك أي سؤال بخصوص سياسة الخصوصية هذه، يسعدنا تواصلك معنا:</p>
+          <p style="margin-top:14px;">📧 <a href="mailto:sokayteam@gmail.com">sokayteam@gmail.com</a></p>
+        </div>
+      </section>
+
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 SOKAY. <span data-i18n-rights>All rights reserved.</span>
+  </footer>
+
+  <script>
+    function setPPLang(lang){
+      document.body.className = 'lang-' + lang;
+      document.querySelectorAll('[data-lang-block]').forEach(el => {
+        el.classList.toggle('active', el.getAttribute('data-lang-block') === lang);
+      });
+      document.getElementById('btnEn').classList.toggle('active', lang==='en');
+      document.getElementById('btnAr').classList.toggle('active', lang==='ar');
+      document.querySelector('[data-i18n-title]').textContent = lang==='en' ? 'Privacy Policy' : 'سياسة الخصوصية';
+      document.querySelector('[data-i18n-updated]').textContent = lang==='en' ? 'Last updated: July 9, 2026' : 'آخر تحديث: 9 يوليو 2026';
+      document.querySelector('[data-i18n-rights]').textContent = lang==='en' ? 'All rights reserved.' : 'جميع الحقوق محفوظة.';
+      document.documentElement.lang = lang;
+      try{ localStorage.setItem('sokay_pp_lang', lang); }catch(e){}
+    }
+    (function(){
+      let saved = 'en';
+      try{ saved = localStorage.getItem('sokay_pp_lang') || 'en'; }catch(e){}
+      if(saved === 'ar') setPPLang('ar');
+    })();
+  </script>
+
+</body>
+</html>
